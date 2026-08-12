@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ashok S - System Administrator & IT Infrastructure Specialist Portfolio">
+    <title>Ashok S | System Administrator Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Animated Tech Background -->
+    <div class="tech-background">
+        <div class="grid-overlay"></div>
+        <div class="particles" id="particles-js"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="glitch-text" data-text="ASHOK_S">ASHOK_S</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link"><i class="fa-solid fa-user-astronaut"></i> About</a></li>
+                <li><a href="#skills" class="nav-link"><i class="fa-solid fa-microchip"></i> Skills</a></li>
+                <li><a href="#experience" class="nav-link"><i class="fa-solid fa-network-wired"></i> Experience</a></li>
+                <li><a href="#projects" class="nav-link"><i class="fa-solid fa-laptop-code"></i> Projects</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fa-solid fa-satellite-dish"></i> Contact</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <button id="theme-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="greeting">> SYSTEM.INIT() ... <span>HELLO_WORLD</span></p>
+                <h1 class="name glitch-text" data-text="I'M ASHOK S">I'M ASHOK S</h1>
+                <h2 class="title">
+                    <span class="typing-text"></span><span class="cursor">_</span>
+                </h2>
+                <p class="description">
+                    Empowering organizations with robust IT infrastructure, advanced automation, and seamless cloud integrations. I build and secure systems so you can build the future.
+                </p>
+                <div class="cta-group">
+                    <a href="#contact" class="btn btn-primary glow-effect">
+                        <i class="fa-solid fa-terminal"></i> Initialize_Contact
+                    </a>
+                    <a href="Ashok_Resume.pdf" download="Ashok_Resume.pdf" class="btn btn-secondary glow-effect" id="download-resume">
+                        <i class="fa-solid fa-download"></i> Fetch_Resume.pdf
+                    </a>
+                </div>
+                <div class="social-links-hero">
+                    <a href="https://www.linkedin.com/in/ashok-s-/" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:ashok30012004@gmail.com" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://github.com" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+            <div class="hero-graphic">
+                <div class="cyber-circle">
+                    <div class="circle-inner">
+                        <i class="fa-solid fa-server cyber-icon"></i>
+                    </div>
+                    <div class="orbit-1"></div>
+                    <div class="orbit-2"></div>
+                    <div class="orbit-3"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2 class="section-title"><span class="bracket">[</span> <span class="highlight">01.</span>_ABOUT_ME <span class="bracket">]</span></h2>
+            <div class="about-container">
+                <div class="about-text glass-panel">
+                    <div class="terminal-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="terminal-title">bash - root@ashok_server</span>
+                    </div>
+                    <div class="terminal-body">
+                        <p class="command">> cat summary.txt</p>
+                        <p class="output">
+                            Results-driven System Administrator with 4+ years of experience engineering and managing Windows-based IT infrastructure, networks, and end-user environments across 200+ endpoints. <br><br>
+                            I specialize in Active Directory, PowerShell automation, patch management, and disaster recovery. My track record includes consistently maintaining 90% system uptime while exceeding SLA requirements.<br><br>
+                            Recently, I led a successful Microsoft 365 migration project and developed custom automation tools utilizing AI (ChatGPT, GitHub Copilot) to radically accelerate delivery. I am currently expanding my capabilities into AWS and advanced cloud architecture.
+                        </p>
+                        <p class="command">> ./check_status.sh</p>
+                        <p class="output success">Status: READY_FOR_NEW_CHALLENGES</p>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <i class="fa-solid fa-clock stat-icon"></i>
+                        <h3 class="stat-number">4+</h3>
+                        <p class="stat-label">Years Experience</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fa-solid fa-desktop stat-icon"></i>
+                        <h3 class="stat-number">200+</h3>
+                        <p class="stat-label">Endpoints Managed</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fa-solid fa-server stat-icon"></i>
+                        <h3 class="stat-number">90%</h3>
+                        <p class="stat-label">Uptime Maintained</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fa-solid fa-bolt stat-icon"></i>
+                        <h3 class="stat-number">100%</h3>
+                        <p class="stat-label">Automation Focus</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title"><span class="bracket">[</span> <span class="highlight">02.</span>_TECH_STACK <span class="bracket">]</span></h2>
+            <div class="skills-grid">
+                
+                <div class="skill-category glass-panel hover-glow">
+                    <h3><i class="fa-brands fa-windows"></i> System Administration</h3>
+                    <ul class="skill-list">
+                        <li><span>Windows Server</span> <div class="skill-bar"><div class="fill" style="width: 95%"></div></div></li>
+                        <li><span>Active Directory / Azure AD</span> <div class="skill-bar"><div class="fill" style="width: 90%"></div></div></li>
+                        <li><span>Group Policy (GPO)</span> <div class="skill-bar"><div class="fill" style="width: 85%"></div></div></li>
+                        <li><span>Patch Management</span> <div class="skill-bar"><div class="fill" style="width: 90%"></div></div></li>
+                    </ul>
+                </div>
+
+                <div class="skill-category glass-panel hover-glow">
+                    <h3><i class="fa-solid fa-terminal"></i> Automation & Scripting</h3>
+                    <ul class="skill-list">
+                        <li><span>PowerShell</span> <div class="skill-bar"><div class="fill" style="width: 95%"></div></div></li>
+                        <li><span>Task Scheduler / Batch</span> <div class="skill-bar"><div class="fill" style="width: 85%"></div></div></li>
+                        <li><span>Winget / Chocolatey</span> <div class="skill-bar"><div class="fill" style="width: 90%"></div></div></li>
+                        <li><span>Registry Config</span> <div class="skill-bar"><div class="fill" style="width: 80%"></div></div></li>
+                    </ul>
+                </div>
+
+                <div class="skill-category glass-panel hover-glow">
+                    <h3><i class="fa-solid fa-cloud"></i> Cloud & Microsoft 365</h3>
+                    <ul class="skill-list">
+                        <li><span>Exchange Online</span> <div class="skill-bar"><div class="fill" style="width: 90%"></div></div></li>
+                        <li><span>Teams / OneDrive / SharePoint</span> <div class="skill-bar"><div class="fill" style="width: 85%"></div></div></li>
+                        <li><span>AWS (Learning)</span> <div class="skill-bar"><div class="fill" style="width: 60%"></div></div></li>
+                        <li><span>MFA & Security Policies</span> <div class="skill-bar"><div class="fill" style="width: 85%"></div></div></li>
+                    </ul>
+                </div>
+
+                <div class="skill-category glass-panel hover-glow">
+                    <h3><i class="fa-solid fa-shield-halved"></i> Security & Networking</h3>
+                    <ul class="skill-list">
+                        <li><span>Backup & Disaster Recovery</span> <div class="skill-bar"><div class="fill" style="width: 90%"></div></div></li>
+                        <li><span>TCP/IP, LAN/WAN</span> <div class="skill-bar"><div class="fill" style="width: 85%"></div></div></li>
+                        <li><span>Firewall & VPN</span> <div class="skill-bar"><div class="fill" style="width: 80%"></div></div></li>
+                        <li><span>Endpoint Protection</span> <div class="skill-bar"><div class="fill" style="width: 90%"></div></div></li>
+                    </ul>
+                </div>
+
+                <div class="skill-category glass-panel hover-glow">
+                    <h3><i class="fa-solid fa-headset"></i> IT Service Management</h3>
+                    <ul class="skill-list">
+                        <li><span>ServiceNow</span> <div class="skill-bar"><div class="fill" style="width: 85%"></div></div></li>
+                        <li><span>SLA Compliance</span> <div class="skill-bar"><div class="fill" style="width: 90%"></div></div></li>
+                        <li><span>Remote Support (TeamViewer)</span> <div class="skill-bar"><div class="fill" style="width: 95%"></div></div></li>
+                        <li><span>ITIL Fundamentals</span> <div class="skill-bar"><div class="fill" style="width: 80%"></div></div></li>
+                    </ul>
+                </div>
+
+                <div class="skill-category glass-panel hover-glow">
+                    <h3><i class="fa-solid fa-code"></i> Dev & AI Tools</h3>
+                    <ul class="skill-list">
+                        <li><span>Python / Java / VB</span> <div class="skill-bar"><div class="fill" style="width: 75%"></div></div></li>
+                        <li><span>SQL / RDBMS</span> <div class="skill-bar"><div class="fill" style="width: 70%"></div></div></li>
+                        <li><span>GitHub Copilot</span> <div class="skill-bar"><div class="fill" style="width: 90%"></div></div></li>
+                        <li><span>ChatGPT API/Prompting</span> <div class="skill-bar"><div class="fill" style="width: 95%"></div></div></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <h2 class="section-title"><span class="bracket">[</span> <span class="highlight">03.</span>_EXPERIENCE_LOG <span class="bracket">]</span></h2>
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot glow-effect"></div>
+                    <div class="timeline-content glass-panel hover-glow">
+                        <div class="timeline-header">
+                            <h3>System Administrator</h3>
+                            <span class="timeline-date">Nov 2025 - Present</span>
+                        </div>
+                        <h4 class="timeline-company"><i class="fa-solid fa-building"></i> Trident Consulting Services, Chennai</h4>
+                        <ul class="timeline-details">
+                            <li><i class="fa-solid fa-angle-right"></i> Administered Active Directory, user accounts, and IT infrastructure for 200+ endpoints.</li>
+                            <li><i class="fa-solid fa-angle-right"></i> Provided Level 2 technical support for hardware, software, Microsoft 365, and networks.</li>
+                            <li><i class="fa-solid fa-angle-right"></i> Managed Windows updates, security patches, and proactive endpoint maintenance.</li>
+                            <li><i class="fa-solid fa-angle-right"></i> <strong>Achievement:</strong> Developed a One-Click PowerShell Deployment Tool to automate software installation and system configuration.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel hover-glow">
+                        <div class="timeline-header">
+                            <h3>System Administrator</h3>
+                            <span class="timeline-date">Jun 2024 - Oct 2025</span>
+                        </div>
+                        <h4 class="timeline-company"><i class="fa-solid fa-building"></i> The Madras Silks India Pvt. Ltd., Chennai</h4>
+                        <ul class="timeline-details">
+                            <li><i class="fa-solid fa-angle-right"></i> Administered desktops, user accounts, and IT systems for 150+ employees globally.</li>
+                            <li><i class="fa-solid fa-angle-right"></i> Managed backup processes and led system recovery efforts, restoring critical data with zero permanent loss.</li>
+                            <li><i class="fa-solid fa-angle-right"></i> <strong>Achievement:</strong> Diagnosed and resolved network connectivity issues, reducing average downtime per incident to under 15 minutes.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel hover-glow">
+                        <div class="timeline-header">
+                            <h3>Technical Support Engineer</h3>
+                            <span class="timeline-date">Jul 2022 - Jun 2024</span>
+                        </div>
+                        <h4 class="timeline-company"><i class="fa-solid fa-building"></i> Sana Technologies, Chennai</h4>
+                        <ul class="timeline-details">
+                            <li><i class="fa-solid fa-angle-right"></i> Delivered end-user technical support for 75+ users across desktops, software, and printers.</li>
+                            <li><i class="fa-solid fa-angle-right"></i> Resolved customer technical issues within SLA timelines, maintaining a 90% customer satisfaction score.</li>
+                            <li><i class="fa-solid fa-angle-right"></i> Provided remote support to off-site users, ensuring uninterrupted service continuity.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title"><span class="bracket">[</span> <span class="highlight">04.</span>_EXECUTABLE_PROJECTS <span class="bracket">]</span></h2>
+            <div class="projects-grid">
+                
+                <div class="project-card glass-panel cyber-border">
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="fa-solid fa-microchip project-icon"></i>
+                            <div class="project-links">
+                                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">End-User Monitoring Tool</h3>
+                        <p class="project-desc">Designed a background automation tool running scheduled maintenance and monitoring tasks. Includes a local Python server for logging.</p>
+                        <div class="project-tech">
+                            <span>PowerShell</span>
+                            <span>Python</span>
+                            <span>SQL</span>
+                            <span>Visual Basic</span>
+                        </div>
+                        <div class="project-metric">
+                            <i class="fa-solid fa-chart-line"></i> Reduced manual check-in time by 40 minutes per shift.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-panel cyber-border">
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="fa-brands fa-microsoft project-icon"></i>
+                        </div>
+                        <h3 class="project-title">M365 Migration Initiative</h3>
+                        <p class="project-desc">Led migration from legacy email to Microsoft 365. Configured Exchange, Teams, OneDrive, and SharePoint. Enabled MFA organization-wide.</p>
+                        <div class="project-tech">
+                            <span>Microsoft 365</span>
+                            <span>Azure AD</span>
+                            <span>Exchange</span>
+                            <span>PowerShell</span>
+                        </div>
+                        <div class="project-metric">
+                            <i class="fa-solid fa-shield-check"></i> Zero downtime rollout with 100% MFA compliance.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-panel cyber-border">
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="fa-solid fa-rocket project-icon"></i>
+                            <div class="project-links">
+                                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">One-Click Deploy Tool</h3>
+                        <p class="project-desc">PowerShell-based automation for zero-touch software installation, Windows settings optimization, and post-installation cleanup.</p>
+                        <div class="project-tech">
+                            <span>PowerShell</span>
+                            <span>Winget</span>
+                            <span>Registry</span>
+                            <span>Batch</span>
+                        </div>
+                        <div class="project-metric">
+                            <i class="fa-solid fa-stopwatch"></i> Reduced setup time from 60 mins to < 10 mins.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Education & Certifications Section -->
+        <section id="education" class="section">
+            <h2 class="section-title"><span class="bracket">[</span> <span class="highlight">05.</span>_KNOWLEDGE_BASE <span class="bracket">]</span></h2>
+            <div class="edu-cert-container">
+                
+                <div class="education-section">
+                    <h3 class="sub-title"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                    <div class="edu-card glass-panel">
+                        <h4>Bachelor of Computer Application (BCA)</h4>
+                        <p class="institution">TMG College of Arts and Science, Manimangalam</p>
+                        <p class="date">Jun 2024 – Jul 2026</p>
+                    </div>
+                    <div class="edu-card glass-panel">
+                        <h4>Diploma in Computer Science Engineering</h4>
+                        <p class="institution">Government Polytechnic College, Chennai</p>
+                        <p class="date">Jun 2019 – Jul 2022</p>
+                    </div>
+                    <div class="edu-card glass-panel">
+                        <h4>HDCP - Honours Diploma in Computer Application</h4>
+                        <p class="institution">CSC Institute, Chennai</p>
+                        <p class="date">Dec 2022</p>
+                    </div>
+                </div>
+
+                <div class="certification-section">
+                    <h3 class="sub-title"><i class="fa-solid fa-certificate"></i> Certifications</h3>
+                    <ul class="cert-list">
+                        <li class="glass-panel"><i class="fa-solid fa-check-circle neon-text"></i> Dell Laptop and Server Certified Engineer</li>
+                        <li class="glass-panel"><i class="fa-solid fa-check-circle neon-text"></i> HP Laptop and Printer Certified Engineer</li>
+                        <li class="glass-panel"><i class="fa-solid fa-check-circle neon-text"></i> Acer Laptop and Desktop Certified Engineer</li>
+                    </ul>
+
+                    <div class="languages glass-panel mt-2">
+                        <h3 class="sub-title"><i class="fa-solid fa-language"></i> Protocols (Languages)</h3>
+                        <div class="lang-tags">
+                            <span class="cyber-tag">English (Fluent)</span>
+                            <span class="cyber-tag">Tamil (Native)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2 class="section-title"><span class="bracket">[</span> <span class="highlight">06.</span>_PING_ME <span class="bracket">]</span></h2>
+            <div class="contact-container">
+                <div class="contact-info glass-panel">
+                    <h3>Connection Endpoints</h3>
+                    <p>My inbox is always open. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                    
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div class="contact-detail">
+                                <strong>Location</strong>
+                                <span>Chennai, India</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <div class="contact-detail">
+                                <strong>Email</strong>
+                                <a href="mailto:ashok30012004@gmail.com">ashok30012004@gmail.com</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <div class="contact-detail">
+                                <strong>Phone</strong>
+                                <a href="tel:+918939100280">+91 8939100280</a>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/ashok-s-/" target="_blank" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com" target="_blank" class="social-btn"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form glass-panel" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder=" " autocomplete="off">
+                        <label for="name">Name / ID</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder=" " autocomplete="off">
+                        <label for="email">Email Address</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                        <label for="message">Message Payload</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary glow-effect w-100">
+                        <i class="fa-solid fa-paper-plane"></i> Transmit_Data
+                    </button>
+                    <div class="form-status"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; <span id="year"></span> Ashok S. Built with <i class="fa-solid fa-bolt neon-text"></i> HTML/CSS/JS.</p>
+            <p class="terminal-footer">root@ashok_portfolio:~# exit</p>
+        </div>
+        <button id="scroll-top" class="scroll-top glass-panel" aria-label="Scroll to top">
+            <i class="fa-solid fa-chevron-up"></i>
+        </button>
+    </footer>
+
+    <!-- Particles.js for advanced background effect -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
